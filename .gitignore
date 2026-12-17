@@ -1,0 +1,46 @@
+# Environment files and local credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local data and generated analysis outputs
+/data/
+/outputs/
+
+# Python environments, bytecode, and test/tool caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Model artifacts and other generated files
+*.joblib
+*.pkl
+*.pickle
+*.model
+*.onnx
+*.pt
+*.pth
+*.log
+*.tmp
+*.temp
+
+# IDE, OS, and notebook-generated files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+
+# Build/package output
+build/
+dist/
+*.egg-info/
